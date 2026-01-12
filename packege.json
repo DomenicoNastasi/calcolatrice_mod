@@ -1,0 +1,15 @@
+{
+  "name": "calcolatrice_2",
+  "version": "1.0.0",
+  "description": "Una calcolatrice semplice in Node.js",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
